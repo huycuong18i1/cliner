@@ -1,0 +1,4 @@
+- Tự cập nhật: Cliner tự kiểm tra bản mới mỗi ngày, cập nhật bằng một nút bấm. Bản cập nhật có chữ ký số, file bị sửa sẽ bị từ chối.
+- Lần đầu chạy tự cài kết nối trình duyệt.
+- Bảo mật: file tải về được đánh dấu "tải từ Internet" để Windows vẫn cảnh báo file lạ; cookie đăng nhập chỉ gửi tới đúng trang và được mã hóa khi lưu; chặn tên file giả đuôi.
+- Thêm HUONG-DAN.txt và thông tin giấy phép thư viện.
